@@ -1,0 +1,8 @@
+/vendor/
+/.venv/
+__pycache__/
+*.parquet
+*.zip
+/.idea/
+/.vscode/
+.env

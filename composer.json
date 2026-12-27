@@ -1,0 +1,20 @@
+{
+    "name": "local/adminer-dump-parquet",
+    "description": "Apache Parquet export plugin for Adminer",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        { "name": "Ahmad Pausi" }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "ext-bcmath": "*",
+        "ext-gmp": "*",
+        "ext-zip": "*",
+        "ext-zlib": "*",
+        "codename/parquet": "^0.7.5"
+    },
+    "require-dev": {
+        "ext-pdo_sqlite": "*"
+    }
+}
